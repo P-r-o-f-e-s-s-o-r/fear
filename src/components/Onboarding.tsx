@@ -18,6 +18,7 @@ import {
   parseAndValidateBackup,
 } from '../lib/backup';
 import { useReducedMotion } from '../hooks/useReducedMotion';
+import { DeveloperFooter } from './DeveloperFooter';
 
 interface OnboardingProps {
   onComplete: (profile: UserProfile) => void;
@@ -317,6 +318,8 @@ export function Onboarding({ onComplete, onImportBackup }: OnboardingProps) {
             </p>
           )}
         </div>
+
+        <DeveloperFooter compact />
       </div>
     </main>
   );

@@ -88,7 +88,7 @@ export function NotesDrawer({
               or memory.
             </p>
           ) : (
-            sortedNotes.map((note) => {
+            sortedNotes.map((note, idx) => {
               const sDate = parseCalendarDate(note.startISO);
               const eDate = parseCalendarDate(note.endISO);
               const range =
@@ -103,6 +103,7 @@ export function NotesDrawer({
                   key={note.id}
                   type="button"
                   className="note-list-card"
+                  style={{ animationDelay: `${Math.min(idx, 8) * 35}ms` }}
                   onClick={() => runClose(() => onSelectNote(note))}
                 >
                   <div className="note-list-meta">

@@ -24,6 +24,7 @@ import { EditModal } from './EditModal';
 import { ResetModal } from './ResetModal';
 import { NoteModal } from './NoteModal';
 import { NotesDrawer } from './NotesDrawer';
+import { DeveloperFooter } from './DeveloperFooter';
 
 interface LifeMapScreenProps {
   profile: UserProfile;
@@ -309,6 +310,8 @@ export function LifeMapScreen({
             what you place in the empty ones.
           </p>
         </blockquote>
+
+        <DeveloperFooter />
       </footer>
 
       {activeBox && (
